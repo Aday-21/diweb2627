@@ -1,0 +1,493 @@
+
+/* ==========================================================================
+   1. GENERAL Y BASE
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b140e;
+    color: #e6f0ea;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: #4ade80;
+}
+
+a:hover {
+    color: #86efac;
+}
+
+/* ==========================================================================
+   2. ESTRUCTURA Y LAYOUT
+   ========================================================================== */
+.site-header,
+.main-nav,
+.nav,
+.score-strip,
+.site-footer {
+    background: #050a07;
+    color: #f3f7f4;
+}
+
+.header-inner,
+.nav-inner,
+.nav__inner,
+.footer-inner,
+.page-shell {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.header-inner,
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-inner {
+    min-height: 78px;
+}
+
+.page-shell {
+    padding: 36px 0 60px;
+}
+
+.page-heading {
+    max-width: 760px;
+    margin-bottom: 26px;
+}
+
+.page-heading h1 {
+    margin: 5px 0;
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+.content-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 290px;
+    gap: 22px;
+    margin-bottom: 24px;
+}
+
+.competition-grid,
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+/* ==========================================================================
+   3. COMPONENTES Y CLASES REUTILIZABLES (INCLUYENDO BEM)
+   ========================================================================== */
+
+/* Marca */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand img {
+    display: block;
+}
+
+.brand-accent,
+.score-strip strong,
+.footer-inner a,
+.hero h1 span {
+    color: #4ade80;
+}
+
+.tagline {
+    color: #9cb3a4;
+}
+
+/* Navegación (BEM: .nav / .nav__inner / .nav__link / .nav__link--active) */
+.nav-inner,
+.nav__inner,
+.score-strip {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-inner,
+.nav__inner {
+    gap: 6px;
+}
+
+.nav-inner a,
+.nav__link {
+    padding: 12px 16px;
+    color: #e6f0ea;
+    text-decoration: none;
+}
+
+.nav-inner a:hover,
+.nav-inner a[aria-current="page"],
+.nav__link:hover,
+.nav__link--active,
+.nav__link[aria-current="page"] {
+    background: #4ade80;
+    color: #050a07;
+}
+
+/* Marcador y etiquetas */
+.score-strip {
+    justify-content: center;
+    gap: 8px 24px;
+    padding: 8px;
+    font-size: 0.85rem;
+}
+
+.score-label,
+.eyebrow {
+    color: #4ade80;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.score-label,
+.hero .eyebrow {
+    color: #86efac;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    display: flex;
+    min-height: 290px;
+    align-items: center;
+    overflow: hidden;
+    margin-bottom: 28px;
+    padding: 36px 6%;
+    border: 1px solid #22422f;
+    border-radius: 12px;
+    background: #13291b;
+    color: #fff;
+}
+
+.hero > div,
+.hero__content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero h1 {
+    margin: 8px 0;
+    font-size: 3rem;
+}
+
+.hero-ball {
+    position: absolute;
+    right: 8%;
+    color: #4ade80;
+    font-size: 12rem;
+    opacity: 0.15;
+}
+
+/* Botones */
+.button-link,
+.btn,
+.btn--primary {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    border-radius: 5px;
+    background: #4ade80;
+    color: #050a07;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button-link:hover,
+.btn:hover,
+.btn--primary:hover {
+    background: #fff;
+    color: #050a07;
+}
+
+/* Tarjetas y paneles */
+.panel,
+.competition-card,
+.news-card {
+    margin-bottom: 20px;
+    padding: 22px;
+    border: 1px solid #1e3828;
+    border-radius: 10px;
+    background: #112117;
+}
+
+.panel h2,
+.competition-card h2,
+.news-copy h2,
+.news-card__title {
+    margin-top: 0;
+    color: #fff;
+}
+
+.panel p,
+.competition-card p,
+.news-copy p,
+.news-card__excerpt,
+.placeholder-card p {
+    color: #adc2b4;
+}
+
+.panel .eyebrow,
+.competition-card .eyebrow,
+.news-copy .eyebrow,
+.news-card__eyebrow {
+    color: #4ade80;
+}
+
+.section-heading,
+.news-teaser {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.section-heading {
+    margin-bottom: 16px;
+}
+
+.section-heading h2,
+.news-teaser h2 {
+    margin: 0;
+    color: #fff;
+}
+
+.section-heading a,
+.text-link,
+.news-copy a,
+.news-card__link {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.competition-card {
+    display: flex;
+    gap: 14px;
+    min-height: 170px;
+    margin: 0;
+}
+
+.competition-mark {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    border-radius: 50%;
+    color: #4ade80;
+    font-weight: bold;
+}
+
+.competition-card p:last-child {
+    margin-bottom: 0;
+}
+
+.live-pill {
+    padding: 5px 9px;
+    border-radius: 20px;
+    color: #4ade80;
+    font-weight: bold;
+}
+
+/* Tarjeta de noticia (BEM: .news-card / .news-card__media / .news-card__body) */
+.news-card {
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+.news-art,
+.news-card__media {
+    display: flex;
+    min-height: 145px;
+    align-items: center;
+    justify-content: center;
+    background: #0a140e;
+    color: #e6f0ea;
+    font-weight: bold;
+}
+
+.art-gold,
+.news-card__media--featured {
+    background: #22c55e;
+    color: #050a07;
+}
+
+.art-amber,
+.news-card__media--secondary {
+    background: #15803d;
+    color: #fff;
+}
+
+.news-copy,
+.news-card__body {
+    padding: 18px;
+}
+
+.attribute-list code {
+    padding: 2px 5px;
+}
+
+.external-reference {
+    padding-top: 12px;
+    border-top: 1px solid #1e3828;
+}
+
+.news-teaser {
+    margin-bottom: 24px;
+}
+
+/* ==========================================================================
+   4. TABLA Y MAPA
+   ========================================================================== */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+caption {
+    padding-bottom: 8px;
+    text-align: left;
+    color: #adc2b4;
+}
+
+th,
+td {
+    padding: 11px;
+    border-bottom: 1px solid #1e3828;
+}
+
+thead th,
+.accent-panel,
+.competition-mark,
+.live-pill,
+.attribute-list code {
+    background: #193323;
+    color: #86efac;
+}
+
+tbody th,
+.attribute-list code {
+    color: #4ade80;
+}
+
+.table-note td {
+    color: #8da395;
+}
+
+.map-frame {
+    overflow: hidden;
+}
+
+.map-frame iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+    border: 0;
+    filter: invert(90%) hue-rotate(180deg);
+}
+
+/* ==========================================================================
+   5. PIE Y PLANTILLA
+   ========================================================================== */
+.footer-inner {
+    min-height: 72px;
+    gap: 12px;
+}
+
+.placeholder-card {
+    margin-top: 18px;
+    padding: 18px;
+    border: 1px dashed #2e593f;
+    background: #0e1c13;
+}
+
+/* ==========================================================================
+   6. AJUSTE PARA MÓVILES
+   ========================================================================== */
+@media (max-width: 700px) {
+    .header-inner,
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 0;
+    }
+
+    .nav-inner,
+    .nav__inner {
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .content-layout,
+    .competition-grid,
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 260px;
+        padding: 28px;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero-ball {
+        right: -25px;
+        font-size: 9rem;
+    }
+
+    .page-heading h1 {
+        font-size: 2rem;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .section-heading,
+    .news-teaser {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    th,
+    td {
+        padding: 9px;
+        white-space: nowrap;
+    }
+
+    .map-frame iframe {
+        height: 280px;
+    }
+}
