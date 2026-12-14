@@ -1,0 +1,80 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Tarjeta del producto */
+.tarjeta {
+    width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px gray;
+}
+
+/* Zona de la imagen */
+.imagen {
+    position: relative;
+}
+
+.imagen img {
+    width: 100%;
+    display: block;
+}
+
+/* Etiqueta de oferta */
+.oferta {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Elemento superpuesto */
+.etiqueta {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: orange;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Contenido */
+.contenido {
+    padding: 15px;
+}
+
+.contenido h2 {
+    font-size: 20px;
+}
+
+.contenido p {
+    color: #555555;
+}
+
+.precio {
+    color: green !important;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

@@ -1,0 +1,57 @@
+
+/* Menú horizontal */
+.menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 15px;
+    background-color: black;
+}
+
+.menu li {
+    margin: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Estados de los enlaces */
+.menu a:hover {
+    color: yellow;
+}
+
+/* Formulario */
+.contenedor {
+    width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Campos del formulario */
+input, textarea {
+    margin: 5px;
+    padding: 10px;
+}
+
+/* Estado focus */
+input:focus, textarea:focus {
+    background-color: lightblue;
+}
+
+/* Estado checked */
+input:checked {
+    accent-color: green;
+}
+
+/* Botones */
+button {
+    margin: 5px;
+    padding: 10px;
+}
+
+/* Estado disabled */
+button:disabled {
+    background-color: gray;
+}
